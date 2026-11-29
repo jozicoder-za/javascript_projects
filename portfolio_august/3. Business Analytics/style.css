@@ -117,3 +117,10 @@ main > section {
   letter-spacing: 0.04em;
   color: #475569;
 }
+
+.metric-card p {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #1f3a5f;
+}
