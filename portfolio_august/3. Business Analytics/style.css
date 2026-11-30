@@ -132,3 +132,10 @@ table {
   margin-bottom: 22px;
   font-size: 15px;
 }
+
+th,
+td {
+  text-align: left;
+  padding: 11px 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
