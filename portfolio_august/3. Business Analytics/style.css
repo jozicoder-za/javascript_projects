@@ -145,3 +145,11 @@ th {
   color: #1f3a5f;
   font-weight: 700;
 }
+
+tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+tbody tr:hover {
+  background: #eff6ff;
+}
