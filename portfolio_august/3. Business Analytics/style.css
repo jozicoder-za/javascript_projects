@@ -124,3 +124,11 @@ main > section {
   font-weight: 700;
   color: #1f3a5f;
 }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+  margin-bottom: 22px;
+  font-size: 15px;
+}
