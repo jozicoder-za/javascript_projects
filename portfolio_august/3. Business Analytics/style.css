@@ -173,3 +173,13 @@ button {
   margin-right: 8px;
   transition: background 0.2s ease;
 }
+
+button:hover {
+  background: #1d4ed8;
+}
+
+#validation-message {
+  color: #b91c1c;
+  font-weight: 700;
+  margin-top: 8px;
+}
