@@ -183,3 +183,11 @@ button:hover {
   font-weight: 700;
   margin-top: 8px;
 }
+
+#upload-status,
+#loading-status,
+#analysis-status {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #334155;
+}
