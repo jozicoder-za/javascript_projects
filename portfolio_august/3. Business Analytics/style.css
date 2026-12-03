@@ -219,3 +219,14 @@ button:hover {
   margin: 4px 0;
   font-size: 13px;
 }
+
+#settings select,
+#settings input[type="date"] {
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  background: #fff;
+  color: #1e293b;
+  font-size: 13px;
+  margin: 5px 8px 8px 0;
+}
