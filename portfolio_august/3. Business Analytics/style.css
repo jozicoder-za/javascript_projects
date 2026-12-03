@@ -209,3 +209,13 @@ button:hover {
   border-radius: 7px;
   padding: 12px 14px;
 }
+
+#reports > div[id$="-container"] h3 {
+  margin: 0 0 7px 0;
+  font-size: 15px;
+}
+
+#reports > div[id$="-container"] p {
+  margin: 4px 0;
+  font-size: 13px;
+}
