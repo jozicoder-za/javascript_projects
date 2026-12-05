@@ -239,3 +239,14 @@ button:hover {
   margin: 0 0 5px 0;
   font-size: 14px;
 }
+
+#sales-chart {
+  width: 100%;
+  max-height: 340px;
+  margin-top: 14px;
+}
+
+body.dark-theme {
+  background: #0f172a;
+  color: #e2e8f0;
+}
