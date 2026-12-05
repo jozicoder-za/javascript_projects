@@ -250,3 +250,15 @@ body.dark-theme {
   background: #0f172a;
   color: #e2e8f0;
 }
+
+body.dark-theme main > header,
+body.dark-theme main > section {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+body.dark-theme .metric-card,
+body.dark-theme #reports > div[id$="-container"] {
+  background: #0f172a;
+  border-color: #334155;
+}
