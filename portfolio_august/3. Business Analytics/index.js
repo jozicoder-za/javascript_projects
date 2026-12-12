@@ -13,3 +13,10 @@ const appState = {
     refreshInterval: 0,
   },
 };
+
+const currencySymbols = {
+  ZAR: "R",
+  USD: "$",
+  EUR: "€",
+  GBP: "£",
+};
