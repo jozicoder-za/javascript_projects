@@ -20,3 +20,10 @@ const currencySymbols = {
   EUR: "€",
   GBP: "£",
 };
+
+function formatCurrency(amount) {
+  const num = Number(amount) || 0;
+  const symbol = currencySymbols[appState.settings.currency] || "R";
+  const decimals = Number(appState.settings.decimalPlaces);
+  const absFormatted = Math.abs(num).toFixed(decimals);
+}
