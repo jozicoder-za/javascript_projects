@@ -46,5 +46,14 @@ function parseCSV(text) {
     headers.forEach((header, idx) => {
       row[header] = values[idx] || "";
     });
+    return {
+      date: row.date || "",
+      product: row.product || "Unknown Product",
+      category: row.category || "Uncategorized",
+      customer: row.customer || "Walk-in Customer",
+      quantity: Number(row.quantity) || 1,
+      sales: Number(row.sales || row.amount) || 0,
+      profit: Number(row.profit) || 0,
+    };
   });
 }
