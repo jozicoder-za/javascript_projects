@@ -26,4 +26,11 @@ function formatCurrency(amount) {
   const symbol = currencySymbols[appState.settings.currency] || "R";
   const decimals = Number(appState.settings.decimalPlaces);
   const absFormatted = Math.abs(num).toFixed(decimals);
+
+  if (num < 0) {
+    return appState.settings.negativeValues === "parentheses"
+      ? `(${symbol} ${absFormatted})`
+      : `-${symbol} ${absFormatted}`;
+  }
+  return `${symbol} ${absFormatted}`;
 }
