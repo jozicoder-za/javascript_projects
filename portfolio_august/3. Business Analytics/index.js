@@ -62,4 +62,10 @@ function handleFileUpload() {
   const fileInput = document.getElementById("file-upload");
   const validationEl = document.getElementById("validation-message");
   const statusEl = document.getElementById("upload-status");
+
+  validationEl.textContent = "";
+  if (!file) {
+    validationEl.textContent = "Please select a CSV or Excel file first.";
+    return;
+  }
 }
