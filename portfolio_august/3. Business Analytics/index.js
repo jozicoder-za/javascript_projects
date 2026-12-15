@@ -68,4 +68,13 @@ function handleFileUpload() {
     validationEl.textContent = "Please select a CSV or Excel file first.";
     return;
   }
+
+  statusEl.textContent = "Reading file...";
+  const reader = new FileReader();
+
+  reader.onload = (event) => {
+    const parsed = parseCSV(event.target.result);
+    appState.records = parsed;
+    appState.filteredRecords = [...parsed];
+  };
 }
