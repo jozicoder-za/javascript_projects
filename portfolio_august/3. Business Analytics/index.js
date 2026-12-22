@@ -76,5 +76,12 @@ function handleFileUpload() {
     const parsed = parseCSV(event.target.result);
     appState.records = parsed;
     appState.filteredRecords = [...parsed];
+
+    document.getElementById("uploaded-file-name").textContent =
+      `File name: ${file.name}`;
+    document.getElementById("uploaded-file-type").textContent =
+      `File type: ${file.name.split(".").pop().tuUpperCase()}`;
+    document.getElementById("uploaded-file-count").textContent =
+      `Records count: ${parsed.length}`;
   };
 }
