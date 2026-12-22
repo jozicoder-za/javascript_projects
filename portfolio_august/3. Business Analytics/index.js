@@ -83,5 +83,9 @@ function handleFileUpload() {
       `File type: ${file.name.split(".").pop().tuUpperCase()}`;
     document.getElementById("uploaded-file-count").textContent =
       `Records count: ${parsed.length}`;
+    statusEl.textContent = "Upload and analysis complete.";
+
+    refreshDashboard();
   };
+  reader.readAsText(file);
 }
