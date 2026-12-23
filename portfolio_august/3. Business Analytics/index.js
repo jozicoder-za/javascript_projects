@@ -98,4 +98,12 @@ function updateMetrics(records) {
   const totalOrders = records.length;
   const averageOrderValue = totalOrders > 0 ? totalSales / totalOrders : 0;
   const uniqueCustomers = new Set(records.map((r) => r.customer)).size;
+
+  document.getElementById("total-sales").textContent =
+    formatCurrency(totalSales);
+  document.getElementById("total-orders").textContent = String(totalOrders);
+  document.getElementById("average-order-value").textContent =
+    formatCurrency(averageOrderValue);
+  document.getElementById("total-customers").textContent =
+    String(uniqueCustomers);
 }
