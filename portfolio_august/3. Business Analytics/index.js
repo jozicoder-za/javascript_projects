@@ -89,3 +89,13 @@ function handleFileUpload() {
   };
   reader.readAsText(file);
 }
+
+function updateMetrics(records) {
+  const totalSales = records.reduce(
+    (sum, r) => sum + (Number(r.sales) || 0),
+    0,
+  );
+  const totalOrders = records.length;
+  const averageOrderValue = totalOrders > 0 ? totalSales / totalOrders : 0;
+  const uniqueCustomers = new Set(records.map((r) => r.customer)).size;
+}
